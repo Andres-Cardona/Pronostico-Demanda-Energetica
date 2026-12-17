@@ -3,7 +3,7 @@
 Pronóstico horario de la demanda del Sistema Interconectado Nacional (SIN) con gradient boosting,
 intervalos de incertidumbre y una app interactiva en Streamlit.
 
-![Vista de la app](resultados/app.png)
+![Vista de la app](resultados/modelo_sample.png)
 
 ## El problema
 Anticipar la demanda ayuda a programar la generación, planear la operación y gestionar riesgo en el mercado.
@@ -82,7 +82,7 @@ streamlit run app.py
 - Automatizar la actualización con GitHub Actions.
 
 ## Autor
-**TU NOMBRE**: ingeniero electricista, M.Sc. y Ph.D. en Física Teórica.
+**Andrés Felipe Cardona Jiménez**: Ingeniero electricista, M.Sc. y Ph.D. en Física.
 
 ---
 Proyecto independiente, sin afiliación con XM. Desarrollado con apoyo de IA (Claude).
