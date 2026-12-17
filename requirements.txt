@@ -1,0 +1,8 @@
+pydataxm
+pandas>=2.2
+numpy
+scikit-learn
+holidays
+requests
+streamlit
+altair

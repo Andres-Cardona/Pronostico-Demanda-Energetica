@@ -1,0 +1,7 @@
+           MAPE (%)  MAPE festivos (%)  MAE (MWh)
+ingenuo        3.30              10.71     326.61
+base           1.89               2.75     187.33
+temp           1.83               2.62     181.36
+temp_nino      1.85               2.66     184.17
+
+Cobertura P10-P90 (temp): 81.2% (ideal: 80%)
